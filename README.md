@@ -408,15 +408,35 @@ The first start of the server creates `profile/KNS/server.json` in the server's 
 {
   "version": 1,
   "message": "Thanks for using KNS tablet, have fun! github.com/kuka42/kukaUX",
-  "features": { "phone": true, "taxi": true, "battle": true, "trap": true, "report": true, "admin": true, "lastdam": true, "benchmark": false },
-  "rewards": { "stunt": true, "stuntCooldown": 120,
-               "stuntSmallMeters": 15, "stuntSmallXP": 10,
-               "stuntMediumMeters": 30, "stuntMediumXP": 20,
-               "stuntBigMeters": 50, "stuntBigXP": 30,
-               "taxi": true, "taxiMinMeters": 3000, "taxiXP": 25,
-               "taxiXPPerKm": 5, "taxiMaxXP": 50,
-               "globetrotter": true, "globetrotterKm": 10, "globetrotterXP": 50,
-               "globetrotterMinMinutes": 25 }
+  "features": {
+               phone": true,
+               "taxi": true,
+               "battle": true,
+               "trap": true,
+               "report": true,
+               "admin": true,
+               "lastdam": true,
+               "benchmark": false
+               },
+"rewards":     {
+               "stunt": true,
+               "stuntCooldown": 120,
+               "stuntSmallMeters": 15,
+               "stuntSmallXP": 10,
+               "stuntMediumMeters": 30,
+               "stuntMediumXP": 20,
+               "stuntBigMeters": 50,
+               "stuntBigXP": 30,
+               "taxi": true,
+               "taxiMinMeters": 3000,
+               "taxiXP": 25,
+               "taxiXPPerKm": 5,
+               "taxiMaxXP": 50,
+               "globetrotter": true,
+               "globetrotterKm": 10,
+               "globetrotterXP": 50,
+               "globetrotterMinMinutes": 25
+               }
 }
 ```
  
