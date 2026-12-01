@@ -409,7 +409,7 @@ The first start of the server creates `profile/KNS/server.json` in the server's 
   "version": 1,
   "message": "Thanks for using KNS tablet, have fun! github.com/kuka42/kukaUX",
   "features": {
-               phone": true,
+               "phone": true,
                "taxi": true,
                "battle": true,
                "trap": true,
