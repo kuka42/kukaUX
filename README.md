@@ -15,9 +15,9 @@ Everything happens on your screen only – other players don't see what you do o
 | Take out / put away the tablet | **Ctrl + M** |
 | Take out the tablet straight into the terminal, ready to type | **Ctrl + Alt + T** |
 | Take out the tablet straight to the kukaOS screen (works from any screen) | **F6** |
-| Inspect the tablet when in hands| **R** (vanilla) |
+| Inspect the tablet when in hands| **R** (vanilla bind) |
 | Toggle input in the terminal | **ENTER** |
-| Tablet actions (map, camera, list…) | **F** on the tablet (vanilla) |
+| Tablet actions (map, camera, list…) | **F** on the tablet (vanilla bind) |
 | Screen brightness | **scroll** on the tablet button |
 | Volume of KNS sounds / radio | **F + scroll** on the tablet button (Volume / Radio volume action) |
 | Back / close a program | **ESC** |
