@@ -141,6 +141,7 @@ Channels and phone calls never mix – nobody on a channel can listen to a call.
 
 ### Good to know
 - Calling the same player again after a decline or no answer needs a short wait.
+- `ringtone` – your phone ringtone: `ringtone list` – all of them, `ringtone <number>` – switch (saved, you hear it for a moment).
 - `call help`, `channel help` – a short summary in the terminal.
 
 ---
@@ -208,6 +209,12 @@ Classic battleships, played over the server against another player – or agains
 - Hide the tablet and the game comes back as you left it, but time on the server keeps going.
 - **Multiplayer:** the sign next to your lodge (**Num 5** facing it) lists bobers of other players on the server. Invite one to a meeting: give WOOD, fight a friendly duel (no XP) or a duel for XP (the winner gets XP, the loser loses half XP), or vibe together – dance to the music and nudge each other. On the sign, **Num 4/6** sets who can invite you: faction, all or off.
 - Saved only on PC, on consoles until you leave the server.
+
+### PARKOUR3D – jumping in the sky (PC only)
+`parkour3d` (or **PARKOUR3D** in the GAMES menu) – jump from crate to crate high in the sky, from the start board to the finish board. A new course every time, real 3D with your own character and gear.
+- **Num 8 / Num 2** forward / back, **Num 4/6** turn, **Num 5** run / walk, **Enter** jump, **Num + / Num -** camera
+- Some gaps are long – take a run-up (**Num 5**).
+- Fall into the sky and you start again. Your time, best time and falls are on the screen.
 
 ### POCKETPET – virtual pet
 `pet` / `pocketpet` – your virtual pet. Name it first (**Num 4/6/8/2** letter, **Enter**), then the egg hatches.
@@ -411,7 +418,7 @@ Reminder: Use the arrow keys to cycle through recent commands.
 - The tablet works only **in your hands** – put it away and it switches off (and remembers where you were).
 - KNS cameras, map following and health of other players work only for **your own faction**.
 - On servers with ranks, every 10 km on foot with the tablet gives rank points (**Globetrotter**). The distance is the FOOT counter in STATS for this session.
-- Some features are **PC only** (files, videos, Wikipedia, HELL, LIDAR, DREAM, MOTO, FPV, SKI, SKIJUMP, VOXEL, CHIP-8, Z-machine, BF) – on consoles you'll see *"This is PC-exclusive feature."* BATTLE, BLOX, HANGMAN, CPTR, ELIZA, LASTDAM, POCKETPET and BENCHMARK work everywhere – PC and console players can play BATTLE together.
+- Some features are **PC only** (files, videos, Wikipedia, HELL, LIDAR, DREAM, MOTO, FPV, SKI, SKIJUMP, VOXEL, PARKOUR3D, CHIP-8, Z-machine, BF) – on consoles you'll see *"This is PC-exclusive feature."* BATTLE, BLOX, HANGMAN, CPTR, ELIZA, LASTDAM, POCKETPET and BENCHMARK work everywhere – PC and console players can play BATTLE together.
 - Settings (brightness, volume, map options, phone, battle, theme, wallpaper, tablet position…) and what you unlocked are saved on your PC in `profile/KNS/` – they stay after leaving the server or restarting the game.
 - On some special days (New Year, Pi Day, Pizza Day, Christmas…) the terminal greets you with a *Today:* line.
 - Not sure about a command? Type it with `help`, e.g. `cctv help`. Or open the **Manual** in the KNS menu.
