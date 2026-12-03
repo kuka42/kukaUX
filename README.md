@@ -91,7 +91,7 @@ Notifications appear on the right side of the screen: invites from other players
 ### KNS menu
 `menu` (or the **i** icon on the kukaOS screen) – everything the tablet can do, in one list:
 - **SEA** (the tablet assistant), **MANUAL** (the tablet manual), **ABOUT**
-- shortcuts to **HEALTH**, **RADIO**, **CCTV**, **OBD**, **ORIGIN**, **MATERIAL**, **AIRCRACK**, **SCANNER** and **LIDAR**
+- shortcuts to **RADIO**, **CCTV**, **OBD**, **ORIGIN**, **MATERIAL**, **AIRCRACK**, **SCANNER**, **3DWORLD** and **LIDAR**
 - **LOG**, **OFFSET** (tablet position in your hand), **BENCHMARK**, **TERMINAL** and **REBOOT**
 - **Num 8 / Num 2** – choose, **Enter** / **Num 5** – open, **ESC** – back to kukaOS
 - In the MANUAL, **Num 5** opens SEA.
