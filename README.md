@@ -14,7 +14,7 @@ Everything happens on your screen only – other players don't see what you do o
 |---|---|
 | Take out / put away the tablet | **Ctrl + M** |
 | Take out the tablet straight into the terminal, ready to type | **Ctrl + Alt + T** |
-| Take out the tablet straight to the kukaOS screen (works from any screen) | **F6** |
+| Take out the tablet straight to the kukaOS screen (works from any screen) | **F4** |
 | Toggle input in the terminal | **ENTER** |
 | Inspect the tablet | **R** when in hands (vanilla bind) |
 | Tablet actions (map, camera, list…) | **F** on the tablet (vanilla bind) |
@@ -53,8 +53,8 @@ The game map on your tablet.
   - `map marker color black` / `blue` / `red` / `other` – arrow color
 
 ### LIST, STATS, STATUS
-- **LIST** – players by faction: kills, deaths, score.
-- **STATS** – your stats for this session and in total: time, distance, your longest vehicle jump (STUNT), kills, deaths, taxi distance, caught bugs, BATTLE wins and your best game scores (CPTR flight, HELL, BLOX, MOTO, FPV, SKI, SKIJUMP, POCKETPET) and your best BENCHMARK score.
+- **LIST** – players by faction: ids, kills, deaths, score.
+- **STATS** – your stats for this session and in total: time, distance, your longest vehicle jump (STUNT), kills, deaths, taxi distance, caught bugs, BATTLE wins and your best game scores (BLOX, BRIX, SNAKE, TANX, MOTO, FPV, SKI, SKIJUMP, CPTR flight, HELL, NEVERON CHASE, POCKETPET) and your best BENCHMARK score.
 - **STATUS** – time, wind, weather, your deployment time (with the whole scenario time in brackets) and a log of events.
 
 TIP:  use **Num 8 / Num 2** to scroll.
@@ -72,14 +72,22 @@ Scans for drones nearby and connects to their cameras. **Ctrl + I / Ctrl + Y** s
 ### LIDAR
 `lidar` – the world in front of you drawn from laser rays, in ASCII, up to 200 m. **ESC** back. PC only.
 
+### 3DWORLD – 3D map (PC only)
+`3dworld` (or `3dmap`, or **3DWORLD** in the KNS menu) – an auto-generated heightmap 3D model of the whole map with your marker (red diamond). Your grid and altitude are in the top left.
+- **Num 4/6/8/2** – rotate, **+ / -** – zoom
+- **Num 5** – whole map / camera over you, **hold Num 5** – auto-rotate on / off
+- **Enter** – free flight: **Num 8/2** forward / back, **Num 4/6** turn, **+ / -** up / down, **Num 5** speed 1x / 2x / 4x / 8x, **Enter** back to the model
+- `3dworld <grid>` – a yellow pin on that spot, e.g. `3dworld 071 112` (100 m squares) or `3dworld 0712 1124` (10 m squares). Top right: the pin's grid and altitude, in the middle: your distance and bearing to it.
+
 ### kukaOS screen
-The **kukaUX** button (or `kukaux` in the terminal, or **F6** from anywhere) switches between the terminal and the kukaOS screen. It shows your FPS, server FPS and ping, the time, day and date.
+The **kukaUX** button (or `kukaux` in the terminal, or **F4** from anywhere) switches between the terminal and the kukaOS screen. It shows your FPS, server FPS and ping, the time, day and date.
 
 At the bottom there is a bar of quick actions (**F** on the icon):
 - **Phone** – the PHONE app (who you can call); during a call it becomes **Hang up**
-- **Camera**, **Selfie** – tablet cameras
+- **Camera** (also **BugGO**), **Selfie** – tablet cameras
 - **Taxi** – calls a taxi; if you are a driver on duty, it opens your taxi calls
-- **BugGO**, **Games** (menu of the tablet games – see **Games**)
+- **Programs** (the boxes icon) – shortcuts in one list: **MAP**, **KNS**, **RADIO**, **CCTV**, **OBD**, **HEALTH**, **KPAD**, **ORIGIN**, **MATERIAL**, **AIRCRACK**, **SCANNER**, **3DWORLD**, **LIDAR**, **LIST**, **STATS** and **STATUS** – **back** or **ESC** returns to kukaOS
+- **Games** (menu of the tablet games – see **Games**)
 - **KNS** (the **i** icon) – opens the **KNS menu** (see below)
 
 You can also use the keyboard on the kukaOS screen:
@@ -92,7 +100,6 @@ Notifications appear on the right side of the screen: invites from other players
 ### KNS menu
 `menu` (or the **i** icon on the kukaOS screen) – everything the tablet can do, in one list:
 - **SEA** (the tablet assistant), **MANUAL** (the tablet manual), **ABOUT**
-- shortcuts to **RADIO**, **CCTV**, **OBD**, **ORIGIN**, **MATERIAL**, **AIRCRACK**, **SCANNER**, **3DWORLD** and **LIDAR**
 - **LOG**, **OFFSET** (tablet position in your hand), **BENCHMARK**, **TERMINAL** and **REBOOT**
 - **Num 8 / Num 2** – choose, **Enter** / **Num 5** – open, **ESC** – back to kukaOS
 - In the MANUAL, **Num 5** opens SEA.
@@ -183,6 +190,7 @@ Need a ride, or want to drive for your team? The tablet has a taxi service – f
 ## Games
 
 `games` (or the **Games** icon on the kukaOS screen) opens the **GAMES** menu: **Num 8 / Num 2** – select, **Enter** or **Num 5** – start, **ESC** – back. Games that work only on PC are not shown on consoles.
+**RETRO CLASSICS** opens its own list – **BLOX**, **BRIX**, **PADDLE** and **SNAKE**; **back** or **ESC** returns to GAMES.
 The last item, **EXTRA**, lists more to play that you type in the terminal (dice, coin, joke, BATTLE with players, sandboxes, your own games) – **Enter**, **Num 5** or **ESC** takes you back to the list.
 
 `help games` lists them all in the terminal, `<name> help` gives a short summary. **ESC** always takes you back.
@@ -201,6 +209,15 @@ Classic battleships, played over the server against another player – or agains
 ### BLOX – falling blocks
 `blox` – **Num 4/6** move, **Num 8** rotate, **Num 2** faster, **Num 5** drop. Full rows disappear, the game gets faster. Best score in STATS.
 
+### BRIX – break the bricks
+`brix` (or **RETRO CLASSICS** in the GAMES menu) – **Num 4/6** move the paddle. Where the ball hits the paddle decides the angle. Clear all the bricks and the next level comes with a faster ball. Lose the ball and it's over – **AGAIN?** yes / no. Best score in STATS.
+
+### PADDLE – table tennis
+`paddle` (or **RETRO CLASSICS**) – you against the tablet. **Num 8/2** move your paddle (left), **Num 5** serve – move to where you want to serve from first. Where the ball hits the paddle decides the angle. Whoever loses the point serves; the tablet serves by itself. Plays until **ESC**.
+
+### SNAKE
+`snake` (or **RETRO CLASSICS**) – eat apples and grow. **Num 4/6/8/2** turn, the walls wrap around, don't bite yourself – **AGAIN?** yes / no. Best score in STATS.
+
 ### HANGMAN
 `hangman` – guess the word letter by letter. **Num 4/6** choose a letter, **Num 8/2** other row, **Enter** or **Num 5** guess. 7 mistakes and you hang.
 
@@ -211,18 +228,28 @@ Classic battleships, played over the server against another player – or agains
 - **Multiplayer:** the sign next to your lodge (**Num 5** facing it) lists bobers of other players on the server. Invite one to a meeting: give WOOD, fight a friendly duel (no XP) or a duel for XP (the winner gets XP, the loser loses half XP), or vibe together – dance to the music and nudge each other. On the sign, **Num 4/6** sets who can invite you: faction, all or off.
 - Saved only on PC, on consoles until you leave the server.
 
-### PARKOUR3D – jumping in the sky (PC only)
-`parkour3d` (or **PARKOUR3D** in the GAMES menu) – jump from crate to crate high in the sky, from the start board to the finish board. A new course every time, real 3D with your own character and gear.
-- **Num 8 / Num 2** forward / back, **Num 4/6** turn, **Num 5** run / walk, **Enter** jump, **Num + / Num -** camera
-- Some gaps are long – take a run-up (**Num 5**).
-- Fall into the sky and you start again. Your time, best time and falls are on the screen.
+### NEVERON – steal, drive, run (PC only)
+`neveron` (or `city3d`, or **NEVERON** in the GAMES menu) – Neveron, a whole 3D city: walk around, steal cars, outrun the police.
+- Menu: **continue** (the story goes on from the first chapter you haven't finished – your chapters and favours are saved), **new story** (from chapter 1, favours back to zero – asks first), **free roam**, **watch**, **exit**.
+- The story: a guy at the gas station has jobs for you, chapter by chapter; talk to him with **Enter** (not while **WANTED**). Kill him or lose what the job needs and the mission is **FAILED**. Finish the job, report back and it's **JOB DONE** – the city goes on. Civilians sometimes need help (also in free roam) – one gets a **green ping**: talk to him (**Enter**), search the green street on the minimap for what he lost, pick it up and bring it back (**DONE**). Your favours are counted on the NEVERON start screen. The yellow ping on the minimap shows where to go; **free roam** – just the city, no mission; **watch**; **exit**.
+- **On foot:** **Num 8/2** forward / back, **Num 4/6** turn, **Num 5** jump, **hold Num 5** walk / run, **Num + / Num -** camera
+- **Enter** – get in a car (any car – stealing one makes you wanted), or knock down a civilian in front of you
+- **In a car:** **Num 8** gas, **Num 2** brake / reverse, **Num 4/6** steer, **Num 5** handbrake, **hold Num 5** look back, **Enter** get out
+- Hitting a civilian or another car makes you **WANTED** – stay still next to the police too long and you are **BUSTED**. Crash at full speed and you are **TRASHED**. To lose the police, get far away from them and stay away – only inside the city, hiding in the forest doesn't count. Your longest chase is in STATS (**NEVERON CHASE**). You can't jump out of a car going faster than 20 km/h.
+
+- Stand still on foot for a few seconds and your character lights a cigarette.
+- In a car you see your speed above the minimap. **Num + and Num -** together – view from above (**Num + / Num -** zoom).
+- **WATCH** in the NEVERON menu – no player, no mission, just the city living: traffic, civilians and a police patrol. **Num 4/6** switch cameras (next to a car's front wheel or a civilian's eyes), **Num 8** view from above the roofs (**Num + / Num -** zoom), **Num 2** back close, **ESC** back to the menu.
+
+### TANX – vector tank battle
+`tanx` (or **TANX** in the GAMES menu) – green vector tanks seen from your turret. **Num 8/2** drive, **Num 4/6** turn, **Num 5** or **Enter** fire. Enemy tanks keep coming and shooting – one hit and you're out (**AGAIN?** yes / no). Your score shows up for a moment after every kill. Best score in STATS.
 
 ### POCKETPET – virtual pet
 `pet` / `pocketpet` – your virtual pet. Name it first (**Num 4/6/8/2** letter, **Enter**), then the egg hatches.
 - **Num 4/6** choose, **Enter** / **Num 5**: FEED, PLAY, SLEEP (WAKE when it sleeps), CLEAN.
 - It lives in real time, also when you are not playing. Leave it alone for about 2-3 days and it dies.
 - Every 30 minutes on servers gives 1 point. FEED, PLAY and SLEEP cost 1 point, WAKE and CLEAN are free.
-- The longest living pet is in STATS (**BEST PET**). `pocketpet clear` – a new egg instead of your pet (points stay).
+- The longest living pet is in STATS (**POCKETPET**). `pocketpet clear` – a new egg instead of your pet (points stay).
 - Saved only on PC, on consoles it lives until you leave the server.
 
 ### Kuka Virtuality (KV) – the tablet's 3D engine (PC only)
@@ -282,7 +309,7 @@ MOTO, FPV, SKI, SKIJUMP, DREAM, VOXEL and also the LIDAR share one engine: **Kuk
 
 ### BugGO – bug hunting
 - `buggo` – a bug hides somewhere near you.
-- Find it with the tablet camera – **BugGO** on the kukaOS screen or `buggo cam` – and catch it with **Enter**.
+- Find it with the tablet camera – **BugGO** on the Camera icon of the kukaOS screen or `buggo cam` – and catch it with **Enter**.
 - `buggo clear` – removes the waiting bug.
 - Caught bugs count in **STATS**. Some are rare… **StackOverflow** unlocks a new feature with `stackoverflow` (see **Themes and wallpapers**).
 
@@ -335,7 +362,7 @@ She runs info commands herself and asks before opening a program or running a co
 ### Useful commands
 
 **Navigation and info**
-- `map`, `kns`, `list`, `stats`, `status`, `aircrack`, `lidar` – open the screens above
+- `map`, `kns`, `list`, `stats`, `status`, `aircrack`, `lidar`, `3dworld` – open the screens above
 - `kns <id>`, `map <id>` – a specific teammate; `players` / `ids` – player IDs
 - `call <id>`, `phone`, `phone list`, `channel <n>` – voice calls and shared channels (see **Phone & channels** section)
 - `health`, `h <id>` – your body or a teammate's: health in %, blood, consciousness, bleeding
@@ -419,7 +446,7 @@ Reminder: Use the arrow keys to cycle through recent commands.
 - The tablet works only **in your hands** – put it away and it switches off (and remembers where you were).
 - KNS cameras, map following and health of other players work only for **your own faction**.
 - On servers with ranks, every 10 km on foot with the tablet gives rank points (**Globetrotter**). The distance is the FOOT counter in STATS for this session.
-- Some features are **PC only** (files, videos, Wikipedia, HELL, LIDAR, DREAM, MOTO, FPV, SKI, SKIJUMP, VOXEL, PARKOUR3D, CHIP-8, Z-machine, BF) – on consoles you'll see *"This is PC-exclusive feature."* BATTLE, BLOX, HANGMAN, CPTR, ELIZA, LASTDAM, POCKETPET and BENCHMARK work everywhere – PC and console players can play BATTLE together.
+- Some features are **PC only** (files, videos, Wikipedia, HELL, LIDAR, 3DWORLD, DREAM, MOTO, FPV, SKI, SKIJUMP, VOXEL, NEVERON, CHIP-8, Z-machine, BF) – on consoles you'll see *"This is PC-exclusive feature."* BATTLE, BLOX, BRIX, PADDLE, SNAKE, TANX, HANGMAN, CPTR, ELIZA, LASTDAM, POCKETPET and BENCHMARK work everywhere – PC and console players can play BATTLE together.
 - Settings (brightness, volume, map options, phone, battle, theme, wallpaper, tablet position…) and what you unlocked are saved on your PC in `profile/KNS/` – they stay after leaving the server or restarting the game.
 - On some special days (New Year, Pi Day, Pizza Day, Christmas…) the terminal greets you with a *Today:* line.
 - Not sure about a command? Type it with `help`, e.g. `cctv help`. Or open the **Manual** in the KNS menu.
