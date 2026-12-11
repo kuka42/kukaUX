@@ -55,6 +55,7 @@ The game map on your tablet.
 ### LIST, STATS, STATUS
 - **LIST** – players by faction: ids, kills, deaths, score.
 - **STATS** – your stats for this session and in total: time, distance, your longest vehicle jump (STUNT), kills, deaths, taxi distance, caught bugs, BATTLE wins and your best game scores (BLOX, BRIX, SNAKE, TANX, MOTO, FPV, SKI, SKIJUMP, CPTR flight, HELL, NEVERON CHASE, POCKETPET) and your best BENCHMARK score.
+- **Num 5** in STATS – **STATS 3D**: your character with all your gear, turning slowly (**Num 4/6** turn, **Num 8/2** tilt the camera, **Num + / Num -** zoom). **Enter** – free camera to get really close (**Num 8/2** move, **Num 4/6** turn, **Num + / Num -** down / up, **Num 5** speed), **Enter** again – back. **ESC** back to STATS.
 - **STATUS** – time, wind, weather, your deployment time (with the whole scenario time in brackets) and a log of events.
 
 TIP:  use **Num 8 / Num 2** to scroll.
@@ -79,6 +80,17 @@ Scans for drones nearby and connects to their cameras. **Ctrl + I / Ctrl + Y** s
 - **Enter** – free flight: **Num 8/2** forward / back, **Num 4/6** turn, **+ / -** up / down, **Num 5** speed 1x / 2x / 4x / 8x, **Enter** back to the model
 - `3dworld <grid>` – a yellow pin on that spot, e.g. `3dworld 071 112` (100 m squares) or `3dworld 0712 1124` (10 m squares). Top right: the pin's grid and altitude, in the middle: your distance and bearing to it.
 
+### SYNTH – simple synthesizer
+`synth` (or **PROGRAMS > MORE > SYNTH**) – play music on an XY pad. Notes snap to the chosen scale, so it always sounds right.
+- **Num 4/6** – note (2 octaves), **Num 8/2** – the board's Y axis, **Enter** – sound on / off
+- Top bar: **+ / -** pick **SOUND** (sine, saw, square, pad, bell), **BOARD**, **SCALE**, **TEMPO** or **SENSITIVITY** (cursor speed), **Num 5** – next value, **hold Num 5** – previous
+- Boards (Y axis): **GATE** – the sound chopped in rhythm (1/4 to 1/32), **VOLUME**, **PITCH** – octave down / up, **ARP** – arpeggio up, down, up-down or random, **CHORD** – a chord: single note, fifth, triad or seventh (with **bell** struck like a strum)
+
+### MUSICBOX – spinning music box
+`musicbox` (or **PROGRAMS > MORE > MUSICBOX**) – dots spinning around the centre play music box notes: the first dot turns once per cycle, the second twice and so on, each one plays its note when it passes the top. They keep making spirals and lines and meet in one line again at the end of the cycle. Inspired by John Whitney's *Digital Harmony*.
+- Top bar: **+ / -** pick **ROOT**, **SCALE**, **ROTATION** (speed) or **DECAY** (how long a note rings), **Num 5** – next value, **hold Num 5** – previous
+- **Enter** – pause
+
 ### kukaOS screen
 The **kukaUX** button (or `kukaux` in the terminal, or **F4** from anywhere) switches between the terminal and the kukaOS screen. It shows your FPS, server FPS and ping, the time, day and date.
 
@@ -86,7 +98,7 @@ At the bottom there is a bar of quick actions (**F** on the icon):
 - **Phone** – the PHONE app (who you can call); during a call it becomes **Hang up**
 - **Camera** (also **BugGO**), **Selfie** – tablet cameras
 - **Taxi** – calls a taxi; if you are a driver on duty, it opens your taxi calls
-- **Programs** (the boxes icon) – shortcuts in one list: **MAP**, **KNS**, **RADIO**, **CCTV**, **OBD**, **HEALTH**, **KPAD**, **ORIGIN**, **MATERIAL**, **AIRCRACK**, **SCANNER**, **3DWORLD**, **LIDAR**, **LIST**, **STATS** and **STATUS** – **back** or **ESC** returns to kukaOS
+- **Programs** (the boxes icon) – shortcuts in one list: **MAP**, **KNS**, **OBD**, **CCTV**, **HEALTH**, **SCANNER**, **AIRCRACK**, **MATERIAL**, **ORIGIN**, **3DWORLD**, **LIDAR**, **LIST**, **STATS** and **STATUS**, plus **MORE** with **RADIO**, **PLAYER**, **VIDEO**, **KPAD**, **SYNTH**, **MUSICBOX** and **DRAGON** – **back** or **ESC** returns to kukaOS
 - **Games** (menu of the tablet games – see **Games**)
 - **KNS** (the **i** icon) – opens the **KNS menu** (see below)
 
@@ -231,7 +243,7 @@ Classic battleships, played over the server against another player – or agains
 ### NEVERON – steal, drive, run (PC only)
 `neveron` (or `city3d`, or **NEVERON** in the GAMES menu) – Neveron, a whole 3D city: walk around, steal cars, outrun the police.
 - Menu: **continue** (the story goes on from the first chapter you haven't finished – your chapters and favours are saved), **new story** (from chapter 1, favours back to zero – asks first), **free roam**, **watch**, **exit**.
-- The story: a guy at the gas station has jobs for you, chapter by chapter; talk to him with **Enter** (not while **WANTED**). Kill him or lose what the job needs and the mission is **FAILED**. Finish the job, report back and it's **JOB DONE** – the city goes on. Civilians sometimes need help (also in free roam) – one gets a **green ping**: talk to him (**Enter**), search the green street on the minimap for what he lost, pick it up and bring it back (**DONE**). Your favours are counted on the NEVERON start screen. The yellow ping on the minimap shows where to go; **free roam** – just the city, no mission; **watch**; **exit**.
+- The story starts with a ride through the city with the guy from the gas station (**Enter** twice skips it). After that he has jobs for you, chapter by chapter – the yellow ping appears when he has one; talk to him with **Enter** (not while **WANTED**). Kill him or lose what the job needs and the mission is **FAILED**. Finish the job, report back and it's **JOB DONE** – the city goes on. Civilians sometimes need help (also in free roam) – one gets a **green ping**: talk to him (**Enter**), search the green street on the minimap for what he lost, pick it up and bring it back (**DONE**). Your favours are counted on the NEVERON start screen. The yellow ping on the minimap shows where to go; **free roam** – just the city, no mission; **watch**; **exit**.
 - **On foot:** **Num 8/2** forward / back, **Num 4/6** turn, **Num 5** jump, **hold Num 5** walk / run, **Num + / Num -** camera
 - **Enter** – get in a car (any car – stealing one makes you wanted), or knock down a civilian in front of you
 - **In a car:** **Num 8** gas, **Num 2** brake / reverse, **Num 4/6** steer, **Num 5** handbrake, **hold Num 5** look back, **Enter** get out
@@ -373,9 +385,11 @@ She runs info commands herself and asks before opening a program or running a co
 - `stunt` – your longest vehicle jump (see **STUNT**)
 - `trap` – set the vehicle trap
 - `obd` – your vehicle: engine, rpm, gear, speed, fuel, damage
+- **Num 5** in OBD – **OBD 3D**: the model of the vehicle you sit in, with its parts (**Num 4/6/8/2** rotate, **Num + / Num -** zoom). **Enter** shows or hides its colliders, **Num 5** goes to the next one – with its name, size and layer. **ESC** back to OBD.
 - `scanner` / `scan` – deployed radios nearby (rough distance and direction)
-- `material` / `mat` – what the surface you look at is made of (ballistics, up to 5 m)
+- `material` / `mat` – what the surface you look at is made of (ballistics, the collider you hit, up to 5 m)
 - `origin` / `ori` – which mod the object you look at comes from, all mods that changed it and its base prefabs (up to 5 m)
+- **Num 5** in ORIGIN – **ORIGIN 3D**: the whole object you look at in 3D, with its parts – the same view as OBD 3D (**Enter** colliders, **Num 5** next one with its name, size and layer, **ESC** back to ORIGIN).
 
 **Server and connection**
 - `net` – server name, server FPS, your FPS, ping, packet loss
