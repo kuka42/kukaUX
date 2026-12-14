@@ -6,6 +6,8 @@
 
 Everything happens on your screen only – other players don't see what you do on your tablet.
 
+Note: The tablet is a physical item - make sure to pick it up from the faction arsenal!
+
 ---
 
 ## Getting started
