@@ -41,7 +41,7 @@ Live view from a teammate's camera. Your own faction only.
 - No teammate camera available → you see your own camera. No camera at all → *NO SIGNAL* (it keeps trying).
 
 ### MAP
-The game map on your tablet.
+The map on your tablet.
 - **Num 8/4/6/2** – move, **+ / -** – zoom, **Num 5** – center on you
 - **Hold Num 5** – follow (auto-center)
 - **F** on the map button while the map is open – closes the map (back to the terminal or the kukaOS screen)
@@ -55,7 +55,7 @@ The game map on your tablet.
   - `map marker color black` / `blue` / `red` / `other` – arrow color
 
 ### LIST, STATS, STATUS
-- **LIST** – players by faction: ids, kills, deaths, score.
+- **LIST** – players by faction: ids, kills, deaths, score (scoreboard shows kills and deaths only if enabled on the server - vanilla scoring component).
 - **STATS** – your stats for this session and in total: time, distance, your longest vehicle jump (STUNT), kills, deaths, taxi distance, caught bugs, BATTLE wins and your best game scores (BLOX, BRIX, SNAKE, TANX, VOIDRUN, LANDER, MOTO, FPV, SKI, SKIJUMP, CPTR flight, HELL, NEVERON CHASE, POCKETPET) and your best BENCHMARK score.
 - **Num 5** in STATS – **STATS 3D**: your character with all your gear, turning slowly (**Num 4/6** turn, **Num 8/2** tilt the camera, **Num + / Num -** zoom). **Enter** – free camera to get really close (**Num 8/2** move, **Num 4/6** turn, **Num + / Num -** down / up, **Num 5** speed), **Enter** again – back. **ESC** back to STATS.
 - **STATUS** – time, wind, weather, your deployment time (with the whole scenario time in brackets) and a log of events.
