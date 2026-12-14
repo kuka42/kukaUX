@@ -102,17 +102,6 @@ Scans for drones nearby and connects to their cameras. **Ctrl + I / Ctrl + Y** s
 - **Enter** – free flight: **Num 8/2** forward / back, **Num 4/6** turn, **+ / -** up / down, **Num 5** speed 1x / 2x / 4x / 8x, **Enter** back to the model
 - `3dworld <grid>` – a yellow pin on that spot, e.g. `3dworld 071 112` (100 m squares) or `3dworld 0712 1124` (10 m squares). Top right: the pin's grid and altitude, in the middle: your distance and bearing to it.
 
-### SYNTH – simple synthesizer
-`synth` (or **PROGRAMS > MORE > SYNTH**) – play music on an XY pad. Notes snap to the chosen scale, so it always sounds right.
-- **Num 4/6** – note (2 octaves), **Num 8/2** – the board's Y axis, **Enter** – sound on / off
-- Top bar: **+ / -** pick **SOUND** (sine, saw, square, pad, bell), **BOARD**, **SCALE**, **TEMPO** or **SENSITIVITY** (cursor speed), **Num 5** – next value, **hold Num 5** – previous
-- Boards (Y axis): **GATE** – the sound chopped in rhythm (1/4 to 1/32), **VOLUME**, **PITCH** – octave down / up, **ARP** – arpeggio up, down, up-down or random, **CHORD** – a chord: single note, fifth, triad or seventh (with **bell** struck like a strum)
-
-### MUSICBOX – spinning music box
-`musicbox` (or **PROGRAMS > MORE > MUSICBOX**) – dots spinning around the centre play music box notes: the first dot turns once per cycle, the second twice and so on, each one plays its note when it passes the top. They keep making spirals and lines and meet in one line again at the end of the cycle. Inspired by John Whitney's *Digital Harmony*.
-- Top bar: **+ / -** pick **ROOT**, **SCALE**, **ROTATION** (speed) or **DECAY** (how long a note rings), **Num 5** – next value, **hold Num 5** – previous
-- **Enter** – pause
-
 ### kukaOS screen
 The **kukaUX** button (or `kukaux` in the terminal, or **F4** from anywhere) switches between the terminal and the kukaOS screen. It shows your FPS, server FPS and ping, the time, day and date.
 
@@ -141,6 +130,17 @@ Notifications appear on the right side of the screen: invites from other players
 ### Themes and wallpapers
 - `theme` – terminal colors, `wallpaper` – backgrounds of the kukaOS screen. Both list what you have; `theme green` / `wallpaper mucha` switches (saved). `default` and `gray` are always available, and `wallpaper black` too.
 - Some are **locked**. Catch a very rare **StackOverflow** with BugGO and type `stackoverflow` – it unlocks a random theme or wallpaper you don't have yet.
+
+### SYNTH – simple synthesizer
+`synth` (or **PROGRAMS > MORE > SYNTH**) – play music on an XY pad. Notes snap to the chosen scale, so it always sounds right.
+- **Num 4/6** – note (2 octaves), **Num 8/2** – the board's Y axis, **Enter** – sound on / off
+- Top bar: **+ / -** pick **SOUND** (sine, saw, square, pad, bell), **BOARD**, **SCALE**, **TEMPO** or **SENSITIVITY** (cursor speed), **Num 5** – next value, **hold Num 5** – previous
+- Boards (Y axis): **GATE** – the sound chopped in rhythm (1/4 to 1/32), **VOLUME**, **PITCH** – octave down / up, **ARP** – arpeggio up, down, up-down or random, **CHORD** – a chord: single note, fifth, triad or seventh (with **bell** struck like a strum)
+
+### MUSICBOX – spinning music box
+`musicbox` (or **PROGRAMS > MORE > MUSICBOX**) – dots spinning around the centre play music box notes: the first dot turns once per cycle, the second twice and so on, each one plays its note when it passes the top. They keep making spirals and lines and meet in one line again at the end of the cycle. Inspired by John Whitney's *Digital Harmony*.
+- Top bar: **+ / -** pick **ROOT**, **SCALE**, **ROTATION** (speed) or **DECAY** (how long a note rings), **Num 5** – next value, **hold Num 5** – previous
+- **Enter** – pause
 
 ---
 
