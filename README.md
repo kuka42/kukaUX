@@ -17,12 +17,12 @@ Everything happens on your screen only – other players don't see what you do o
 | Take out the tablet straight into the terminal, ready to type (works from any screen, and when the tablet is away) | **Ctrl + Alt + T** |
 | Toggle input in the terminal / confirm | **ENTER** |
 | Inspect the tablet | **R** when in hands (vanilla bind) |
-| Tablet actions (map, camera, list…) | **F** on the tablet (vanilla bind) |
+| Tablet actions (map, camera, list…) | **F** on the tablet when inspected (vanilla bind) |
 | Screen brightness | **F + scroll** on the tablet button |
 | Volume of KNS sounds / radio | **F + scroll** on the tablet button (Volume / Radio volume action) |
 | Back / close a program / turn off the tablet | **ESC** |
 
-Other keybinds are listed below by program.
+Other keybinds are listed below by program and are essential for the tablet to fully function!
 
 All keys can be changed in **Settings → Controls → KUKA**.
 
