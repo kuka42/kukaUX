@@ -13,7 +13,7 @@ Everything happens on your screen only – other players don't see what you do o
 | Action | Default key |
 |---|---|
 | Take out / put away the tablet | **Ctrl + M** |
-| Take out the tablet straight into the terminal, ready to type | **Ctrl + Alt + T** |
+| Take out the tablet straight into the terminal, ready to type (works from any screen, and when the tablet is away) | **Ctrl + Alt + T** |
 | Take out the tablet straight to the kukaOS screen (works from any screen, and when the tablet is away) | **F4** |
 | Toggle input in the terminal | **ENTER** |
 | Inspect the tablet | **R** when in hands (vanilla bind) |
