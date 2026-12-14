@@ -22,6 +22,8 @@ Everything happens on your screen only – other players don't see what you do o
 | Volume of KNS sounds / radio | **F + scroll** on the tablet button (Volume / Radio volume action) |
 | Back / close a program | **ESC** |
 
+Other keybinds are listed below by program.
+
 All keys can be changed in **Settings → Controls → KUKA**.
 
 The first time you switch the tablet on in a life, it boots up – give it a second.
