@@ -6,11 +6,13 @@
 
 Everything happens on your screen only – other players don't see what you do on your tablet.
 
-Note: The tablet is a physical item - make sure to pick it up from the faction arsenal!
+Note: The tablet is a physical item - make sure to pick it up from the faction arsenal (equipment box).
 
 ---
 
 ## Getting started
+
+The first time you switch the tablet on in a life, it boots up – give it a second.
 
 | Action | Default key |
 |---|---|
@@ -18,19 +20,31 @@ Note: The tablet is a physical item - make sure to pick it up from the faction a
 | Take out the tablet straight to the kukaOS screen (works from any screen, and when the tablet is away) | **F4** |
 | Take out the tablet straight into the terminal, ready to type (works from any screen, and when the tablet is away) | **Ctrl + Alt + T** |
 | Toggle input in the terminal / confirm | **ENTER** |
+| Auto-complete the command | **TAB** (PC only) |
+| Navigate through command history | **Up / Down Arrows** (PC only) |
 | Inspect the tablet | **R** when in hands (vanilla bind) |
 | Tablet actions (map, camera, list…) | **F** on the tablet when inspected (vanilla bind) |
-| Screen brightness | **F + scroll** on the tablet button |
+| Screen brightness | **F + scroll** on the tablet button (Backlight action) |
 | Volume of KNS sounds / radio | **F + scroll** on the tablet button (Volume / Radio volume action) |
 | Back / close a program / turn off the tablet | **ESC** |
 
-Other keybinds are listed below by program and are essential for the tablet to fully function!
+Other keybinds and their functions are listed below by program, and are essential for the tablet (kukaUX) to fully function. Without setting up these keys on console (or if you lack a numpad on your PC keyboard) you won't even be able to navigate its UI.
+
+| General | Default key |
+|---|---|
+| Up | **num8** |
+| Down | **num2** |
+| Left | **num4** |
+| Right | **num6** |
+| Center | **num5** |
+| Plus | **num+** |
+| Minus | **num-** |
 
 All keys can be changed in **Settings → Controls → KUKA**.
 
-The first time you switch the tablet on in a life, it boots up – give it a second.
-
 **The tablet remembers where you were.** If you put it away (e.g. to sprint) and take it out again, the map, AIRCRACK, the KNS camera, LIST, STATS, STATUS, SCANNER, TAXI, PHONE, BugGO, LASTDAM, POCKETPET and the KNS menu come back exactly as you left them. Other programs return to the terminal. A BATTLE game keeps going in the background – type `battle` to get back to it.
+
+Note: The tablet supports virtual keyboard input for typing in the terminal on Xbox and PS5.
 
 ---
 
@@ -38,9 +52,13 @@ The first time you switch the tablet on in a life, it boots up – give it a sec
 
 ### KNS – helmet cameras
 Live view from a teammate's camera. Your own faction only.
-- **Ctrl + I / Ctrl + Y** – next / previous camera
-- **Ctrl + U** – full screen and back
 - No teammate camera available → you see your own camera. No camera at all → *NO SIGNAL* (it keeps trying).
+
+| KNS | Default key |
+|---|---|
+| Toggle camera / fullscreen | **Ctrl + U** |
+| Next camera | **Ctrl + I** |
+| Previous camera | **Ctrl + Y** |
 
 ### MAP
 The map on your tablet.
@@ -409,7 +427,7 @@ She runs info commands herself and asks before opening a program or running a co
 
 **Camera and CCTV**
 - `camera` – back camera; **hold Num 5** to take a photo
-- `selfie` – front camera (mirrored)
+- `selfie` – front camera
 - `camera list` – your saved photos (folder `profile/KNS/screenshots`)
 - **KNS CCTV camera** – an item (from the arsenal): take it in your hand and place it like a charge – on a wall, an object or a vehicle (it rides along). `cctv` – connect (up to 500 m, the server can set 100-600 m), `cctv off` – disconnect. One placed camera per player – placing a new one removes the old. It stays when you die; everyone can see it, one or two shots destroy it, and if someone picks it up your signal is gone.
 
@@ -528,7 +546,7 @@ The first start of the server creates `profile/KNS/server.json` in the server's 
 - `admin` – a player's ping (`admin`, one per session) shows in the server console and log: *"[kukaUX] Server received ping from NAME { GUID }."*
 - `lastdam` – LASTDAM with other players (the sign next to the lodge: bober list, meetings, duels, vibe). Solo LASTDAM always works.
 - `benchmark` – **off by default.** When on, players can send their BENCHMARK and network test results (one of each per session) – saved in `profile/KNS/benchmarks/` (name, GUID, faction, platform, versions and results). The server console shows *"[kukaUX] NAME sent a benchmark to the server."*
-- `cctv` – the CCTV view of a placed KNS CCTV camera (the camera item itself is an ordinary item). `cctvRange` – how far from the camera the view works, 100-600 m (500 by default).
+- `cctv` – the CCTV view of a placed KNS CCTV camera (the camera item itself is an ordinary item - it's in the arsenal equipment box). `Range` – how far from the camera the view works, 100-600 m (500 by default).
 - `reports/` and `benchmarks/` keep at most 500 files each – when a folder is full, nothing new is saved until you delete old files (a warning goes to the server log).
 - `rewards` – rank points for STUNT jumps: `stunt` on / off, points for a jump from `stuntSmallMeters` / `stuntMediumMeters` / `stuntBigMeters`, and `stuntCooldown` – seconds between rewards for one player.
 - `rewards` – rank points for TAXI drivers: `taxi` on / off, `taxiXP` once per finished ride, if the driver drove the client in the same vehicle for at least `taxiMinMeters`, plus `taxiXPPerKm` for every further full kilometre, at most `taxiMaxXP` per ride.
