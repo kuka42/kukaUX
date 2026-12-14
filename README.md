@@ -14,7 +14,7 @@ Everything happens on your screen only – other players don't see what you do o
 |---|---|
 | Take out / put away the tablet | **Ctrl + M** |
 | Take out the tablet straight into the terminal, ready to type | **Ctrl + Alt + T** |
-| Take out the tablet straight to the kukaOS screen (works from any screen) | **F4** |
+| Take out the tablet straight to the kukaOS screen (works from any screen, and when the tablet is away) | **F4** |
 | Toggle input in the terminal | **ENTER** |
 | Inspect the tablet | **R** when in hands (vanilla bind) |
 | Tablet actions (map, camera, list…) | **F** on the tablet (vanilla bind) |
@@ -54,7 +54,7 @@ The game map on your tablet.
 
 ### LIST, STATS, STATUS
 - **LIST** – players by faction: ids, kills, deaths, score.
-- **STATS** – your stats for this session and in total: time, distance, your longest vehicle jump (STUNT), kills, deaths, taxi distance, caught bugs, BATTLE wins and your best game scores (BLOX, BRIX, SNAKE, TANX, MOTO, FPV, SKI, SKIJUMP, CPTR flight, HELL, NEVERON CHASE, POCKETPET) and your best BENCHMARK score.
+- **STATS** – your stats for this session and in total: time, distance, your longest vehicle jump (STUNT), kills, deaths, taxi distance, caught bugs, BATTLE wins and your best game scores (BLOX, BRIX, SNAKE, TANX, VOIDRUN, LANDER, MOTO, FPV, SKI, SKIJUMP, CPTR flight, HELL, NEVERON CHASE, POCKETPET) and your best BENCHMARK score.
 - **Num 5** in STATS – **STATS 3D**: your character with all your gear, turning slowly (**Num 4/6** turn, **Num 8/2** tilt the camera, **Num + / Num -** zoom). **Enter** – free camera to get really close (**Num 8/2** move, **Num 4/6** turn, **Num + / Num -** down / up, **Num 5** speed), **Enter** again – back. **ESC** back to STATS.
 - **STATUS** – time, wind, weather, your deployment time (with the whole scenario time in brackets) and a log of events.
 
@@ -98,7 +98,7 @@ At the bottom there is a bar of quick actions (**F** on the icon):
 - **Phone** – the PHONE app (who you can call); during a call it becomes **Hang up**
 - **Camera** (also **BugGO**), **Selfie** – tablet cameras
 - **Taxi** – calls a taxi; if you are a driver on duty, it opens your taxi calls
-- **Programs** (the boxes icon) – shortcuts in one list: **MAP**, **KNS**, **OBD**, **CCTV**, **HEALTH**, **SCANNER**, **AIRCRACK**, **MATERIAL**, **ORIGIN**, **3DWORLD**, **LIDAR**, **LIST**, **STATS** and **STATUS**, plus **MORE** with **RADIO**, **PLAYER**, **VIDEO**, **KPAD**, **SYNTH**, **MUSICBOX** and **DRAGON** – **back** or **ESC** returns to kukaOS
+- **Programs** (the boxes icon) – shortcuts in one list: **MAP**, **KNS**, **OBD**, **CCTV**, **HEALTH**, **SCANNER**, **AIRCRACK**, **MATERIAL**, **ORIGIN**, **3DWORLD**, **LIDAR**, **LIST**, **STATS** and **STATUS**, plus **MORE** with **RADIO**, **PLAYER**, **VIDEO**, **KPAD**, **RC**, **SYNTH**, **MUSICBOX** and **DRAGON** – **back** or **ESC** returns to kukaOS
 - **Games** (menu of the tablet games – see **Games**)
 - **KNS** (the **i** icon) – opens the **KNS menu** (see below)
 
@@ -202,7 +202,7 @@ Need a ride, or want to drive for your team? The tablet has a taxi service – f
 ## Games
 
 `games` (or the **Games** icon on the kukaOS screen) opens the **GAMES** menu: **Num 8 / Num 2** – select, **Enter** or **Num 5** – start, **ESC** – back. Games that work only on PC are not shown on consoles.
-**RETRO CLASSICS** opens its own list – **BLOX**, **BRIX**, **PADDLE** and **SNAKE**; **back** or **ESC** returns to GAMES.
+**RETRO CLASSICS** opens its own list – **BLOX**, **BRIX**, **LANDER**, **PADDLE** and **SNAKE**; **back** or **ESC** returns to GAMES.
 The last item, **EXTRA**, lists more to play that you type in the terminal (dice, coin, joke, BATTLE with players, sandboxes, your own games) – **Enter**, **Num 5** or **ESC** takes you back to the list.
 
 `help games` lists them all in the terminal, `<name> help` gives a short summary. **ESC** always takes you back.
@@ -223,6 +223,9 @@ Classic battleships, played over the server against another player – or agains
 
 ### BRIX – break the bricks
 `brix` (or **RETRO CLASSICS** in the GAMES menu) – **Num 4/6** move the paddle. Where the ball hits the paddle decides the angle. Clear all the bricks and the next level comes with a faster ball. Lose the ball and it's over – **AGAIN?** yes / no. Best score in STATS.
+
+### LANDER – moon landing
+`lander` (or **RETRO CLASSICS**) – land on the moon in white vector lines. **Num 4/6** turn, **Num 8** engine. Touch down slowly, straight and level on a **2X** or **4X** pad – space wind keeps pushing you sideways. Score: (250 + leftover fuel × 5) × pad multiplier, then **AGAIN?** yes / no. Best landing in STATS. Altitude, speeds, angle, fuel and wind are shown on screen.
 
 ### PADDLE – table tennis
 `paddle` (or **RETRO CLASSICS**) – you against the tablet. **Num 8/2** move your paddle (left), **Num 5** serve – move to where you want to serve from first. Where the ball hits the paddle decides the angle. Whoever loses the point serves; the tablet serves by itself. Plays until **ESC**.
@@ -255,6 +258,9 @@ Classic battleships, played over the server against another player – or agains
 
 ### TANX – vector tank battle
 `tanx` (or **TANX** in the GAMES menu) – green vector tanks seen from your turret. **Num 8/2** drive, **Num 4/6** turn, **Num 5** or **Enter** fire. Enemy tanks keep coming and shooting – one hit and you're out (**AGAIN?** yes / no). Your score shows up for a moment after every kill. Best score in STATS.
+
+### VOIDRUN – vector space flight
+`voidrun` (or **VOIDRUN** in the GAMES menu) – fly through space in green vector lines. **Num 4/6/8/2** steer (the ship tilts and slowly drifts back to the centre), **Num 5** or **Enter** fire. Meteors come faster and thicker the longer you fly – dodge them or shoot them. Every now and then an enemy ship shows up ahead and shoots at where you are, so keep moving. 3 shields – a meteor or an enemy shot takes one (**AGAIN?** yes / no at the end). Score: distance + 50 per meteor + 500 per enemy ship. Best score in STATS.
 
 ### POCKETPET – virtual pet
 `pet` / `pocketpet` – your virtual pet. Name it first (**Num 4/6/8/2** letter, **Enter**), then the egg hatches.
@@ -386,7 +392,7 @@ She runs info commands herself and asks before opening a program or running a co
 - `trap` – set the vehicle trap
 - `obd` – your vehicle: engine, rpm, gear, speed, fuel, damage
 - **Num 5** in OBD – **OBD 3D**: the model of the vehicle you sit in, with its parts (**Num 4/6/8/2** rotate, **Num + / Num -** zoom). **Enter** shows or hides its colliders, **Num 5** goes to the next one – with its name, size and layer. **ESC** back to OBD.
-- `scanner` / `scan` – deployed radios nearby (rough distance and direction)
+- `scanner` / `scan` – deployed radios and placed CCTV cameras nearby (rough distance and direction; your own camera shows *(yours)*)
 - `material` / `mat` – what the surface you look at is made of (ballistics, the collider you hit, up to 5 m)
 - `origin` / `ori` – which mod the object you look at comes from, all mods that changed it and its base prefabs (up to 5 m)
 - **Num 5** in ORIGIN – **ORIGIN 3D**: the whole object you look at in 3D, with its parts – the same view as OBD 3D (**Enter** colliders, **Num 5** next one with its name, size and layer, **ESC** back to ORIGIN).
@@ -401,7 +407,10 @@ She runs info commands herself and asks before opening a program or running a co
 - `camera` – back camera; **hold Num 5** to take a photo
 - `selfie` – front camera (mirrored)
 - `camera list` – your saved photos (folder `profile/KNS/screenshots`)
-- `cctv set [height] [direction]` – place your CCTV camera here (height 10-100 cm), `cctv` – connect (up to 300 m), `cctv off` – remove. One camera, gone when you die.
+- **KNS CCTV camera** – an item (from the arsenal): take it in your hand and place it like a charge – on a wall, an object or a vehicle (it rides along). `cctv` – connect (up to 500 m, the server can set 100-600 m), `cctv off` – disconnect. One placed camera per player – placing a new one removes the old. It stays when you die; everyone can see it, one or two shots destroy it, and if someone picks it up your signal is gone.
+
+**RC car**
+- **KNS RC car** – an item (from the arsenal): take it in your hand and place it on the ground like a charge. `rc` – drive it from the tablet with the camera on the car: **Num 8/2** throttle / reverse, **Num 4/6** steer, **Num 5** horn. Up to 24 km/h, it follows the terrain and stops at walls and high steps. Everyone can see it drive and hear its motor; it can be shot. One car per player – a new one replaces the old. Range like CCTV (500 m, the server can set 100-600 m).
 
 **Fun**
 - `games` – see the **Games** section (`games` opens the menu)
@@ -483,7 +492,9 @@ The first start of the server creates `profile/KNS/server.json` in the server's 
     "report": true,
     "admin": true,
     "lastdam": true,
-    "benchmark": false
+    "benchmark": false,
+    "cctv": true,
+    "cctvRange": 500
   },
   "rewards": {
     "stunt": true,
@@ -513,6 +524,7 @@ The first start of the server creates `profile/KNS/server.json` in the server's 
 - `admin` – a player's ping (`admin`, one per session) shows in the server console and log: *"[kukaUX] Server received ping from NAME { GUID }."*
 - `lastdam` – LASTDAM with other players (the sign next to the lodge: bober list, meetings, duels, vibe). Solo LASTDAM always works.
 - `benchmark` – **off by default.** When on, players can send their BENCHMARK and network test results (one of each per session) – saved in `profile/KNS/benchmarks/` (name, GUID, faction, platform, versions and results). The server console shows *"[kukaUX] NAME sent a benchmark to the server."*
+- `cctv` – the CCTV view of a placed KNS CCTV camera (the camera item itself is an ordinary item). `cctvRange` – how far from the camera the view works, 100-600 m (500 by default).
 - `reports/` and `benchmarks/` keep at most 500 files each – when a folder is full, nothing new is saved until you delete old files (a warning goes to the server log).
 - `rewards` – rank points for STUNT jumps: `stunt` on / off, points for a jump from `stuntSmallMeters` / `stuntMediumMeters` / `stuntBigMeters`, and `stuntCooldown` – seconds between rewards for one player.
 - `rewards` – rank points for TAXI drivers: `taxi` on / off, `taxiXP` once per finished ride, if the driver drove the client in the same vehicle for at least `taxiMinMeters`, plus `taxiXPPerKm` for every further full kilometre, at most `taxiMaxXP` per ride.
